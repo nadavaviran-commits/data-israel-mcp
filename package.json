@@ -1,0 +1,31 @@
+{
+  "name": "data-israel-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Israeli open data (data.gov.il + CBS)",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "data-israel-mcp": "./dist/bin/cli.js"
+  },
+  "main": "./dist/src/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/bin/cli.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "axios": "^1.7.9",
+    "p-limit": "^6.2.0",
+    "xml2js": "^0.6.2",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/xml2js": "^0.4.14",
+    "typescript": "^5.8.3"
+  }
+}
